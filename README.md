@@ -1,2 +1,2 @@
 # framesforge-releases
-Frames Forge Release eecutables
+Frames Forge Release executables
